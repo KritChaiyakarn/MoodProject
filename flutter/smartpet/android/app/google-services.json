@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1005610142442",
+    "project_id": "smartpetfeeder-178ff",
+    "storage_bucket": "smartpetfeeder-178ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1005610142442:android:308b945a21cddfddce2593",
+        "android_client_info": {
+          "package_name": "com.example.smartpetfeeder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCkhyS8hBmM2xMkMLaNd4lP4q9Q2xlkIg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
