@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+.env
+npm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.pub-cache/
+pubspec.lock
+
+# OS
+.DS_Store
+Thumbs.db
